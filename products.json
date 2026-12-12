@@ -4,20 +4,20 @@
     "name": "버터색 백팩",
     "referencePrice": 83400,
     "description": "이미 가진 옷과 잘 어울리는지, 비슷한 제품이 있는지 생각해 보세요.",
-    "imageFile": "product1.jpg"
+    "imageFile": "product1.jpeg"
   },
   {
     "id": 2,
     "name": "에어팟 케이스",
     "referencePrice": 14900,
     "description": "가지고 다니기 편한 크기인지, 가격은 괜찮은지 확인해 보세요.",
-    "imageFile": "product2.jpg"
+    "imageFile": "product2.jpeg"
   },
   {
     "id": 3,
     "name": "V넥 니트",
     "referencePrice": 33100,
     "description": "이미 가진 옷과 잘 어울리는지, 꼭 필요한지 생각해 보세요.",
-    "imageFile": "product3.jpg"
+    "imageFile": "product3.jpeg"
   }
 ]
