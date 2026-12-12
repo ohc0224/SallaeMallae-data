@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "머플러",
+    "referencePrice": 30000,
+    "description": "추운 날 사용할 머플러. 이미 가진 옷과 잘 어울리는지, 비슷한 제품이 있는지 생각해 보세요.",
+    "imageFile": "product1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "텀블러",
+    "referencePrice": 25000,
+    "description": "학교와 외출 시 사용할 텀블러. 가지고 다니기 편한 크기인지, 세척하기 쉬운지 확인해 보세요.",
+    "imageFile": "product2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "무선 마우스",
+    "referencePrice": 20000,
+    "description": "공부와 작업에 사용할 무선 마우스. 지금 사용하는 제품을 교체할 필요가 있는지 생각해 보세요.",
+    "imageFile": "product3.jpg"
+  }
+]
